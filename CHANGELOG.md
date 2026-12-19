@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.288](https://github.com/scratchfoundation/scratch-sb1-converter/compare/v2.0.287...v2.0.288) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([b3a7fe8](https://github.com/scratchfoundation/scratch-sb1-converter/commit/b3a7fe8b5cd99175968a39ae012e523011c24c13))
+
 ## [2.0.287](https://github.com/scratchfoundation/scratch-sb1-converter/compare/v2.0.286...v2.0.287) (2026-12-13)
 
 
